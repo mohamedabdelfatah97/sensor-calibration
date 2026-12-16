@@ -1,0 +1,22 @@
+# Local captures, metadata and device-specific calibration are never tracked.
+runs/
+*.csv
+*.json
+*.jsonl
+*.bin
+*.pgm
+*.ppm
+*.png
+*.jpg
+*.jpeg
+*.bag
+*.db3
+*.zip
+*.log
+*.sha256
+*.yaml
+*.npy
+*.so*
+__pycache__/
+imu_probe
+stereo_pair
